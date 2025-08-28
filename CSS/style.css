@@ -1,0 +1,423 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+     height: 100%;
+     width: 100%;
+}
+ nav{
+    height: 14vh;
+    width: 100%;
+    background-color: aqua;
+    position: relative;
+ }
+ .top_nav{
+ height:6vh;
+ width: 100%;
+ background-color: #45484D;
+ display: flex;
+ flex-direction: row;
+ color: white;
+ }
+
+ .top_nav_left{
+     height: 6vh;
+     width: 50%;
+     /* background-color: chartreuse; */
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     align-items: center;
+     gap: 3vh;
+ }
+ .info{
+    font-size: 2.5vh;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: row;
+    gap: 1vh;
+    justify-content: center;
+    align-items: center;
+ }
+ #skype img{
+     height: 4vh;
+     width: 4vh;
+ }
+  .top_nav_right{
+      height: 6vh;
+      width: 50%;
+      /* background-color: rgb(242, 0, 255); */
+      display: flex;
+      justify-content: start;
+      align-items: center;
+      padding-left: 20vh;
+ }
+
+ .top_nav_right a{
+    text-decoration: none;
+ }
+ 
+ .instagram img{
+ height: 4vh;
+ }
+  
+.facebook img{
+ height: 5vh;
+}
+
+.twitter img{
+ height: 5vh;
+}
+
+.linkedin img{
+ height: 3.5vh;
+}
+
+
+
+
+ /* start for bottum nav */
+
+  .bottum_nav{
+   height:8vh;
+   width: 100%;
+   background-color: #FFFFFF;
+   display: flex;
+   flex-direction: row;
+   position: sticky;
+   top: 0px;
+ }
+
+ .bottum-nav-left{
+     height: 8vh;
+     width: 30%;
+     background-color:#ffffff ;
+ }
+ .bottum-nav-left{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 15vh;
+ }
+/* .bottum-nav-left img{
+ height: 5vh;
+} */
+  .bottum-nav-right{
+       height: 8vh;
+     width: 70%;
+     background-position: rgb(26, 26, 255);
+     display: flex;
+     flex-direction: row;
+     justify-content: center;
+     align-items: center;
+     gap: 3vh;
+ }
+ .bottum-nav-right-10 a{
+    font-size: 2vh;
+    font-weight: 550;
+ }
+ .bottum-nav-right a{
+    text-decoration: none;
+    color:  #626569;
+ }
+ .bottum-nav-right-1{
+    border-left: 1px solid #626569;
+    padding-left: 1.5vh;
+ }
+  .bottum-nav-right-2{
+    border-left: 1px solid #45484D;
+    padding-left: 1.5vh;
+ }
+  .bottum-nav-right-3{
+    border-left: 1px solid #45484D;
+    padding-left: 1.5vh;
+ }
+  .bottum-nav-right-4{
+    border-left: 1px solid #45484D;
+    padding-left: 1.5vh;
+ }
+  .bottum-nav-right-5{
+    border-left: 1px solid #45484D;
+    padding-left: 1.5vh;
+ }
+  .bottum-nav-right-6{
+    border-left: 1px solid #45484D;
+    padding-left: 1.5vh;
+ }
+  .bottum-nav-right-7{
+    border-left: 1px solid #45484D;
+    padding-left: 1.5vh;
+ }
+
+/* services section  start from here ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~*/
+ 
+.services{
+   height: 90vh;
+   width: 100%;
+   background-color: cornflowerblue;
+   display: flex;
+   flex-direction: row;
+ }
+
+.services_part_1{
+height:90vh ;
+width: 30vw;
+background-color: #666666;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.s-p-1-box{
+  height: 80vh;
+  width: 25vw;
+  background-color: red;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.s-p-1-box-1{
+height: 10vh;
+width: 50vh;
+ background-image: linear-gradient(#0D66AA, #087F7C);
+ border-radius: 1vh;
+ border: 0.2px solid white;
+display: flex;
+flex-direction: row;
+justify-content: start;
+align-items: center;
+gap: 2vh;
+padding-left: 5vh;
+}
+.arrowdiv{
+border: 1px solid white;
+border-radius: 50%;
+padding: 1vh;
+}
+.ri-arrow-right-line{
+  color: #12bab4;
+}
+.mobileappdiv{
+color: white;
+}
+.phoneimage{
+  position: relative;
+}
+.phoneimage img{
+ height: 4vh;
+ width: 3vw;
+ object-fit: contain;
+ object-position: center;
+}
+
+.s-p-1-box-2{
+height: 10vh;
+width: 50vh;
+background-color:#cdc2c2;
+border-bottom: 2px solid white;
+}
+.s-p-1-box-3{
+height: 10vh;
+width: 50vh;
+background-color: #cbc6c6;
+border-bottom: 2px solid white;
+}
+.s-p-1-box-4{
+height: 10vh;
+width: 50vh;
+background-color: #bcb5b5;
+border-bottom: 2px solid white;
+}
+.s-p-1-box-5{
+height: 10vh;
+width: 50vh;
+background-color:#b8b0b0;
+border-bottom: 2px solid white;
+}
+.s-p-1-box-6{
+height: 10vh;
+width: 50vh;
+background-color: #bbb3b3;
+border-bottom: 2px solid white;
+}
+.s-p-1-box-7{
+height: 10vh;
+width: 50vh;
+background-color: #cac3c3;
+border-bottom: 2px solid white;
+}
+
+
+
+.services_part_2{
+   height:90vh ;
+   width: 30vw;
+   background-color: beige;
+}
+.services_part_3{
+   height:90vh ;
+   width: 40vw;
+   background-color: blueviolet;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ /* footer part start from hare~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ */
+
+ .footer{
+    height: 60vh;
+    width: 100%;
+    background-color: #161212;
+    display: flex;
+    flex-direction: row;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+ .footer_part_1{
+   height: 60vh;
+   width: 25%;
+   /* background-color: chartreuse; */
+   display: flex;
+   flex-direction: column;
+   justify-content: start;
+   align-items: center;
+   padding-top: 5vh;
+ }
+
+.logo_1 img{
+padding-bottom: 2vh;
+height: 12vh;
+}
+
+.founded p{
+padding-left: 15vh;
+padding-right: 8vh;
+color: #666666;
+font-size: 2.3vh;
+}
+
+  .footer_part_2{
+   height: 60vh;
+   width: 25%;
+   /* background-color: rgb(26, 197, 197); */
+   display: flex;
+   flex-direction: column;
+   gap: 2vh;
+   padding-top: 5.5vh;
+   color: #666666;
+ }
+ .contact{
+    color: white;
+    font-size: 2vh;
+    padding-top: 2vh;
+ }
+  .footer_part_3{
+   height: 60vh;
+   width: 25%;
+   /* background-color: chocolate; */
+ }
+ .footer_social_media{
+   display: flex;
+   justify-content: center;
+   flex-direction: row;
+   align-items: center;
+ }
+
+ .footer_part_3{
+   display: flex;
+   flex-direction: column;
+   align-items:center;
+   padding-top: 6vh;
+ }
+
+
+ .footer_social_heading h2{
+ font-size: 4vh;
+ color: azure;
+ padding-bottom: 2.5vh;
+ }
+ .footer_social_media{
+   gap: 2vh;
+ }
+ .footer_social_media a{
+text-decoration: none;
+color: #FFFFFF;
+font-size: 3.5vh;
+background-color: #45484D;
+border-radius: 50%;
+padding: 1vh;
+ }
+
+ .footer_social_media a:hover{
+   background-color: #FFFFFF;
+   color:#0C52A1;
+ }
+
+   .footer_part_4{
+   height: 60vh;
+   width: 25%;
+   /* background-color: rgb(11, 8, 196); */
+   display: flex;
+   justify-content: end;
+   align-items: end;
+   padding-bottom: 10vh;
+   padding-right: 2vh;
+ }
+ .animation_whatsap{
+   height:30vh;
+   width: 20%;
+   /* background-color: cadetblue; */
+   display:flex ;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   gap: 3.5vh;
+ }
+ .animation_whatsap a{
+   font-size: 5vh;
+   text-decoration: none;
+   color: azure;
+   background-color: #66A858;
+   padding: 2vh;
+   border-radius: 50%;
+   animation: upsdown;
+   animation-duration: 10s;
+   animation-delay: 1s;
+   animation-timing-function: ease-out;
+   animation-iteration-count: infinite;
+ }
+@keyframes upsdown{
+ from {background-color: red;}
+  to {background-color: yellow;}
+}
+
+/* footer part end here */
